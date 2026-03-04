@@ -1,0 +1,5 @@
+{
+  "name": "SignalPro Analyzer",
+  "description": "Professional industrial signal analysis tool for time, frequency, and time-frequency domain processing.",
+  "requestFramePermissions": []
+}
